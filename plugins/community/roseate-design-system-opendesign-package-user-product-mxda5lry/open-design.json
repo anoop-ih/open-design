@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "roseate-design-system-opendesign-package-user-product-mxda5lry",
+  "title": "Roseate design system (OpenDesign package `user:product`)",
+  "version": "0.1.0",
+  "description": "Source folder: `/Users/anoop/work/roseate` (tokens in `src/theme/tokens`, antd mapping in `src/theme/antd/createAntdTheme.ts`, fonts in `src/styles/index.css`, logo in `src/components/logo/logo.tsx`).",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
